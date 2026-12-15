@@ -30,8 +30,8 @@ Aplicativo web interativo desenvolvido em **Python** e **Streamlit** que simula 
 
 ### 1. Clone o repositório
 ```bash
-git clone https://github.com/jamesluvwest/codespaces-blank.git
-cd codespaces-blank
+git clone https://github.com/jamesluvwest/plaid-mcp-financial-chat.git
+cd plaid-mcp-financial-chat
 ```
 
 ### 2. Crie e ative um ambiente virtual
