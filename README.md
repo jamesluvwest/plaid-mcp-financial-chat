@@ -30,8 +30,8 @@ Aplicativo web interativo desenvolvido em **Python** e **Streamlit** que simula 
 
 ### 1. Clone o repositório
 ```bash
-git clone https://github.com
-cd SEU-REPOSITORIO
+git clone https://github.com/jamesluvwest/codespaces-blank.git
+cd codespaces-blank
 ```
 
 ### 2. Crie e ative um ambiente virtual
