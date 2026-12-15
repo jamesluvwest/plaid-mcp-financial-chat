@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "pluggy": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.pluggy.ai/mcp"]
+    },
+    "plaid": {
+      "type": "stdio",
+      "command": "bash",
+      "args": [
+        "-c",
+        "set -a && source .env && set +a && uvx --python 3.12 --with plaid-python==26.0.0 mcp-server-plaid"
+      ]
+    }
+  }
+}
